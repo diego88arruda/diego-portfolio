@@ -767,6 +767,12 @@ h3 {
 .project-sublede {
   margin-bottom: 24px;
 }
+.project-card .project-access {
+  color: var(--cyan);
+  margin-top: 12px;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
 .project-link {
   color: var(--mint);
   align-items: center;
