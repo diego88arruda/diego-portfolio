@@ -634,19 +634,43 @@ var oe = {
   ],
   le = [
     {
-      name: `Autoescola Ellus`,
-      href: `https://ellus-prototipo.vercel.app`,
-      description: `Protótipo de site para a CFC Ellus, autoescola de Carapicuíba, feito como demonstração com dados de exemplo. Traz um hero com vídeo em loop de um personagem 3D dirigindo o carro da marca, simulador de pacotes por categoria (A, B, A+B, D, E, adição e reciclagem) de 5 em 5 aulas, agendamento de aula prática em cinco passos — tipo de aula, instrutor, dia, horário e dados — com código de reserva e opção de cancelar ou remarcar, simulado da prova teórica do DETRAN com correção e explicações por tema, e carrossel da frota com carros, micro-ônibus e caminhão. O site é responsivo e acessível, em HTML, CSS e JavaScript puro, com localStorage, publicação na Vercel e mídia de imagem e vídeo gerada por IA. É um protótipo em demonstração.`,
+      name: `TaskUp`,
+      href: `https://taskupapp.vercel.app`,
+      private: !0,
+      description: `App pessoal de produtividade e memória: tarefas com subtarefas, recorrência e Top 3 do dia, contextos Pessoal e Profissional e indicadores de progresso. Feito em Next.js e Supabase, instalável como PWA no celular.`,
+    },
+    {
+      name: `Flux`,
+      href: `https://meuflux.vercel.app`,
+      private: !0,
+      description: `Controle financeiro pessoal: contas e saldos, cartões e faturas, lançamentos com receitas e despesas, importação de extratos e faturas em CSV/OFX e visão do mês. Feito em Next.js e Supabase, instalável como PWA.`,
+    },
+    {
+      name: `PaceUp`,
+      href: `https://paceupapp.vercel.app`,
+      private: !0,
+      description: `Acompanhamento de corridas: registro das corridas, painel com ritmo, volume e recordes, comparação entre corridas e meta mensal de quilômetros. Feito em Next.js e Supabase, instalável como PWA.`,
     },
     {
       name: `LearnUp`,
       href: `https://learnupapp.vercel.app`,
-      description: `Plataforma pessoal de aprendizagem.`,
+      private: !0,
+      description: `Plataforma pessoal de aprendizagem: temas organizados em módulos com aulas em Markdown, quizzes e acompanhamento do progresso. Feito em Next.js e Supabase, instalável como PWA.`,
+    },
+    {
+      name: `Bolão Copa 2026`,
+      href: `https://bolaocopati.vercel.app`,
+      description: `Bolão da Copa do Mundo 2026 para o time de TI: palpites de placar por participante com PIN, ranking geral e por rodada, conquistas, regras de pontuação e painel do administrador. Feito em React com Supabase.`,
     },
     {
       name: `InovaLab 3D`,
       href: `https://inovalab3d.vercel.app`,
-      description: `Catálogo de peças em impressão 3D.`,
+      description: `Catálogo de produtos em impressão 3D, feitos sob encomenda, com pedidos pelo WhatsApp e painel de administração. Feito em Next.js e Supabase.`,
+    },
+    {
+      name: `Autoescola Ellus`,
+      href: `https://ellus-prototipo.vercel.app`,
+      description: `Protótipo de site para a CFC Ellus, autoescola de Carapicuíba, feito como demonstração com dados de exemplo. Traz um hero com vídeo em loop de um personagem 3D dirigindo o carro da marca, simulador de pacotes por categoria (A, B, A+B, D, E, adição e reciclagem) de 5 em 5 aulas, agendamento de aula prática em cinco passos — tipo de aula, instrutor, dia, horário e dados — com código de reserva e opção de cancelar ou remarcar, simulado da prova teórica do DETRAN com correção e explicações por tema, e carrossel da frota com carros, micro-ônibus e caminhão. O site é responsivo e acessível, em HTML, CSS e JavaScript puro, com localStorage, publicação na Vercel e mídia de imagem e vídeo gerada por IA. É um protótipo em demonstração.`,
     },
   ],
   ue = [
@@ -1186,7 +1210,7 @@ function ve() {
         }),
         (0, f.jsx)(`p`, {
           className: `lede project-sublede`,
-          children: `Iniciativas pessoais, fora do ambiente de trabalho.`,
+          children: `Iniciativas pessoais e apps criados por mim, fora do ambiente de trabalho.`,
         }),
         (0, f.jsx)(`div`, {
           className: `project-grid`,
@@ -1201,6 +1225,11 @@ function ve() {
                     children: (0, f.jsx)(`h3`, { children: e.name }),
                   }),
                   (0, f.jsx)(`p`, { children: e.description }),
+                  e.private &&
+                    (0, f.jsx)(`p`, {
+                      className: `project-access`,
+                      children: `Acesso privado: exige login.`,
+                    }),
                   (0, f.jsxs)(`a`, {
                     className: `project-link`,
                     href: e.href,
